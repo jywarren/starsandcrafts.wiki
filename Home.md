@@ -31,3 +31,7 @@ Different roles (helm, sensors) connect to the server via the starsandcrafts-cli
 `sensors:grid:on`
 
 `sensors:grid:off`
+
+### Tactical
+
+`tactical:torpedo`
